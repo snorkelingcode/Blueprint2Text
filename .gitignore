@@ -1,0 +1,21 @@
+node_modules
+dist
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor / tooling
+.vscode/
+.idea/
+*.swp
+.claude/
+
+# UE plugin build artifacts (when the plugin is dropped into a UE project,
+# UE will generate these — we only ship source)
+ue-plugin/Node2TextDumper/Binaries/
+ue-plugin/Node2TextDumper/Intermediate/
+ue-plugin/Node2TextDumper/Saved/
+ue-plugin/Node2TextDumper/Build/
+ue-plugin/Node2TextDumper/.vs/
